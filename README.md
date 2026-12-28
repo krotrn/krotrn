@@ -8,7 +8,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-krotrn.vercel.app-111?style=flat-square&logo=vercel&logoColor=white)](https://krotrn.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-krotrn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/krotrn)
 [![Email](https://img.shields.io/badge/Email-karan.ks.dev%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:karan.ks.dev@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20·%201857-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/krotrn)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Knight%20·%201880-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/krotrn)
 
 </div>
 
@@ -29,15 +29,15 @@ I'm a final-year CSE student at **NIT Arunachal Pradesh**. I like building thing
 
 #### 🏔️ [Campus Connect](https://github.com/coding-pundit-nitap/campus-connect) · [live ↗](https://connect.nitap.ac.in)
 Our hostels sit ~100 m uphill from the market, so vendors had to climb once for every single order. Campus Connect groups orders into time slots so a vendor makes **one trip for many orders**, with OTP-verified delivery.
-- Handles up to **500 orders/min** without duplicate or lost orders
-- Fast lookups (**under 50 ms**) and live notifications for students and vendors
+- Concurrent checkouts **can't oversell stock** or corrupt batch totals, using PostgreSQL row locks
+- Live batch progress and notifications for students and vendors
 - Self-hosted with full monitoring and alerts
 
 `Next.js` `PostgreSQL` `Redis` `BullMQ` `Docker` `Nginx`
 
 #### 🤖 [AEIA - AI Engineering Intelligence Assistant](https://github.com/krotrn/campus-connect-ai)
 Ask questions about a large codebase in plain English and get answers that cite the exact code they came from.
-- Finds the right code for **every query** in its test set, with **zero hallucinated answers** in evaluation
+- Finds a relevant file in the **top 5 for all 20** questions in its test set
 - Can also answer questions about git history, code changes, and file dependencies
 
 `Python` `FastAPI` `LangGraph` `Qdrant` `Gemini`
@@ -49,7 +49,14 @@ Led an 8-member team during my internship to build the college's website and adm
 
 `Next.js` `Fastify` `PostgreSQL` `Docker` `Nginx`
 
-#### 📡 [apsta](https://github.com/krotrn/apsta)
+#### 🎓 [Alumni Network](https://github.com/coding-pundit-nitap/alumni)
+An alumni platform for the institute: verified profiles, a directory, mentorship, jobs and events.
+- A **transactional outbox** keeps emails and notifications safe when the queue fails
+- Database constraints stop events and mentors from being overbooked
+
+`Next.js` `PostgreSQL` `Prisma` `Redis` `BullMQ`
+
+#### 📡 [twinfi](https://github.com/krotrn/twinfi)
 A Linux tool that lets you stay on Wi-Fi and share a hotspot at the same time.
 
 `Python` `Linux`
@@ -98,8 +105,8 @@ Also: BullMQ · MinIO (S3) · Socket.IO · SSE · LangGraph · Qdrant · RBAC ·
 
 - 🥇 **Winner, CAN Hackathon (NERIST)** - built a working delivery MVP in 6 hours.
 - 🧠 **Amazon ML Summer School 2026** - selected in the top 3,000 out of 1.3 lakh+ applicants
-- ⚔️ **LeetCode Knight** - rating 1857 (top ~6%), 700+ problems solved
-- ⭐ 90+ stars across open-source projects
+- ⚔️ **LeetCode Knight** - rating 1880 (top 6%), 790+ problems solved
+- 🤝 **President, Coding Pundit** - grew the club to 50+ active members and mentored 50+ juniors
 
 ---
 
