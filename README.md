@@ -37,7 +37,7 @@ Our hostels sit ~100 m uphill from the market, so vendors had to climb once for 
 
 #### 🤖 [AEIA - AI Engineering Intelligence Assistant](https://github.com/krotrn/campus-connect-ai)
 Ask questions about a large codebase in plain English and get answers that cite the exact code they came from.
-- Finds a relevant file in the **top 5 for all 20** questions in its test set
+- Finds a relevant file in the **top 10 for all 20** questions in its test set (top 5 for 18)
 - Can also answer questions about git history, code changes, and file dependencies
 
 `Python` `FastAPI` `LangGraph` `Qdrant` `Gemini`
